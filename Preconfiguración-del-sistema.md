@@ -41,6 +41,10 @@ Una vez instalado el sistema [Raspberry Pi OS](https://www.raspberrypi.org/softw
 
 ![](https://user-images.githubusercontent.com/72696244/117048853-bbb33580-ad13-11eb-83c5-a707170e8ce8.png)
 
+### El sistema ya es óptimo para la instalación del proyecto. 
+
+A continuación, buscamos la aplicación "LXTerminal" del menú  "accesorios", e introducimos el código, (línea por línea pulsando la tecla "Enter") que se encuentra en la página principal de este proyecto.
+
 
 
 
