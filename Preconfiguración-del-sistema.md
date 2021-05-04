@@ -43,7 +43,7 @@ Una vez instalado el sistema [Raspberry Pi OS](https://www.raspberrypi.org/softw
 
 ### El sistema ya es óptimo para la instalación del proyecto. 
 
-A continuación, buscamos la aplicación "LXTerminal" del menú  "accesorios", e introducimos el código, (línea por línea pulsando la tecla "Enter") que se encuentra en la página principal de este proyecto.
+A continuación, buscamos la aplicación "LXTerminal" del menú  "accesorios", e introducimos el código, (línea por línea pulsando la tecla "Enter") que se encuentra en la [página principal](https://github.com/aosucas499/pischooltv) de este proyecto.
 
 
 
